@@ -2,6 +2,9 @@
 
 Built as part of a hackathon, **AstraX Customs** is an interactive WebXR-powered 3D car customization web app developed with React, Vite, Tailwind CSS, and `@google/model-viewer`. Explore optimized 3D car models, customize exterior and interior colors in real time, and preview vehicles in AR on supported devices.
 
+# Demo
+- **Experience Live:** https://astraxcustoms-3dcarcustomization.vercel.app/
+
 ## Features
 
 - **Dark Studio UI:** Unified `#020409` dark studio theme with `#0A66FF` electric-blue accents across Home, Models, 3D Customizer, Team, and Contact pages.
@@ -102,6 +105,7 @@ AstraX/
 ```
 
 ## Demo
+
 
 - **Demo Video:** https://drive.google.com/file/d/14Xvm2XzQHAhrdtcy7N8uEXmZIiBl2rC3/view?usp=drive_link
 
